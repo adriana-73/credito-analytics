@@ -30,7 +30,7 @@ Toda segunda-feira, a consolidação manual das propostas de crédito entre as t
 
 ## 2. Estrutura do Repositório
 
-text
+```text
 vale-do-cacau-credito-analytics/
 ├── data/
 │   ├── raw/
@@ -55,7 +55,7 @@ vale-do-cacau-credito-analytics/
 ├── src/
 ├── .gitignore
 ├── README.md
-└── requirements.txt
+└── requirements.txt´´´
 
 
 ## 3. Como Executar
