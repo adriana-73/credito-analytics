@@ -55,7 +55,7 @@ vale-do-cacau-credito-analytics/
 ├── src/
 ├── .gitignore
 ├── README.md
-└── requirements.txt´´´
+└── requirements.txt
 
 
 ## 3. Como Executar
