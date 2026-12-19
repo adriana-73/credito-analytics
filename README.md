@@ -103,7 +103,7 @@ vale-do-cacau-credito-analytics/
 | Crédito pessoal | 33 | 2,79 |
 
 ### Painel Executivo
-![Painel Executivo - Sicredi Vale do Cacau](reports/painel_indicadores_parte4.png)
+![Painel Executivo - Sicredi Vale do Cacau](https://raw.githubusercontent.com/adriana-73/vale-do-cacau-credito-analytics/main/reports/painel_indicadores_parte4.png)
 
 ## 6. Principais Decisões e Regras de Negócio
 
