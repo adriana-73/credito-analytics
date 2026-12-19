@@ -30,6 +30,7 @@ Toda segunda-feira, a consolidação manual das propostas de crédito entre as t
 
 ## 2. Estrutura do Repositório
 
+text
 vale-do-cacau-credito-analytics/
 ├── data/
 │   ├── raw/
@@ -56,37 +57,31 @@ vale-do-cacau-credito-analytics/
 ├── README.md
 └── requirements.txt
 
-3. Como Executar
 
-1. Instale as dependências listadas em requirements.txt (pandas, numpy, requests, openpyxl, matplotlib).
+## 3. Como Executar
 
+1. Instale as dependências especificadas em requirements.txt (pandas, numpy, requests, openpyxl, matplotlib).
 2. Mantenha os CSVs brutos das agências em data/raw/.
-
 3. Abra notebooks/analise_sicredi.ipynb no VS Code / Jupyter e execute as células em sequência (ou clique em Executar Tudo).
 
 4. Confira os artefatos gerados:
-
-* Base processada: data/processed/base_consolidada_sicredi.csv
-
-* Indicadores e gráficos: reports/indicadores_diretoria.xlsx, reports/painel_indicadores_parte4.png e CSVs ind_*.csv
-
-* Alertas e auditoria: reports/mensagens_alerta_gerentes.txt, reports/mensagens_alerta_gerentes.csv e reports/execucao_log.txt
+   * Base processada: data/processed/base_consolidada_sicredi.csv
+   * Indicadores e gráficos: reports/indicadores_diretoria.xlsx, reports/painel_indicadores_parte4.png e CSVs ind_*.csv
+   * Alertas e auditoria: reports/mensagens_alerta_gerentes.txt, reports/mensagens_alerta_gerentes.csv e reports/execucao_log.txt
 
 ## 4. Auditoria de Qualidade e Reconciliação
 
 * Volumetria: 145 linhas brutas → 143 após limpeza/deduplicação inicial (Ilhéus: 45, Itabuna: 60, Jequié: 38) → 141 registros na base consolidada/log (Novas: 0 | Atualizadas: 141).
-
 * Pendências de data: 29 propostas sem data_decisao (12 em Ilhéus, 11 em Itabuna e 6 em Jequié).
-
-* CEPs e área de atuação: 17 ocorrências de CEP (14 não encontrados no ViaCEP + 3 inválidos/nulos, resultando em municipio = 'Não informado')
+* CEPs e área de atuação: 17 ocorrências de CEP (14 não encontrados no ViaCEP + 3 inválidos/nulos, resultando em municipio = 'Não informado').
 
 
 | Classificação de CEP / Área | Quantidade |
 | :--- | :---: |
-| Dentro da área de atuação | 116 |
-| CEP inválido | 15 |
-| Fora da área de atuação | 10 |
-| CEP vazio | 2 |
+
+| CEP inválido | 126 |
+| Fora da área de atuação | 14 |
+| CEP vazio | 3 |
 
 ## 5. Indicadores da Diretoria
 
@@ -113,29 +108,18 @@ vale-do-cacau-credito-analytics/
 ## 6. Principais Decisões e Regras de Negócio
 
 * Padronização de colunas e textos: remoção de espaços extras, normalização de caixa e mapeamento de domínios antes de agregações.
-
 * Duplicidades e valores nulos: identificação e tratamento de registros duplicados e campos ausentes com registro de auditoria antes das análises.
-
 * Datas e dias úteis: conversão de datas para formato temporal e cálculo de dias úteis em aberto (np.busday_count) considerando a data de referência 11/12/2026.
-
 * Propostas paradas: filtro de propostas em aberto/pendentes com mais de 5 dias úteis em aberto, ordenadas por gerente e tempo de espera para priorização.
-
 * Auditoria de CEP e área de atuação: validação de CEPs e classificação em relação à área de atuação da cooperativa para apoiar a conformidade.
 
 ## 7. Alertas, Bônus de Feriados e Integração BPM
-
 * Alertas ativos: 22 propostas paradas (> 5 dias úteis em 11/12/2026), consolidadas em reports/mensagens_alerta_gerentes.txt e reports/mensagens_alerta_gerentes.csv.
-
 * Bônus de dias úteis: calendário de 9 feriados nacionais de 2026 aplicado no cálculo (dias_uteis_com_feriados) e registrado em reports/execucao_log.txt.
-
 * Integração BPM: temporizador de SLA na etapa Em análise, com aviso preventivo em D+3 dias úteis, escalonamento ao gerente em D+5 dias úteis e pausa formal apenas em pendência documental registrada.
 
-## 8. Próximos Passos / Melhorias Futuras
-
+## 8. Próximos Passos / Melhorias Futuras 
 * Incluir feriados municipais e estaduais adicionais da Bahia no cálculo de dias úteis (complementando os 9 feriados nacionais já aplicados).
-
 * Adicionar cache local para consultas de CEP (ex.: ViaCEP) a fim de deixar a execução mais rápida e resiliente a quedas de rede.
-
 * Integrar o envio automático das mensagens de alerta por e-mail ou mensageria interna após revisão da coordenação.
-
 * Criar testes automatizados para validar novas remessas de CSVs antes da geração dos indicadores.
