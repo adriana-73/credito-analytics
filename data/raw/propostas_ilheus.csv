@@ -1,0 +1,46 @@
+Proposta,DataEntrada,Associado,CEP,Linha,Valor,Situacao,DataDecisao,Gerente
+ILH-0001,2026-11-30,A96230,45600000,custeio agricola,43450.0,recusado,2026-12-09,João Pedro Alves
+ILH-0002,2026-12-02,A94357,45653000,capital de giro,32250.0,em analise,,João Pedro Alves
+ILH-0003,2026-11-25,A77147,45655000,custeio agricola,65450.0,em analise,,João Pedro Alves
+ILH-0004,2026-11-30,A79765,45658000,capital de giro,50700.0,recusado,2026-12-11,João Pedro Alves
+ILH-0005,2026-12-04,A57196,45655000,microcredito,5300.0,recusado,2026-12-11,Patrícia Lima
+ILH-0006,2026-11-13,A92646,45600000,custeio agricola,74000.0,pendente doc,,Patrícia Lima
+ILH-0007,2026-11-03,A77329,44002000,microcredito,7850.0,aprovado,2026-11-12,Patrícia Lima
+ILH-0008,2026-12-03,A61380,45658000,financ. veiculos,42600.0,recusado,2026-12-11,Patrícia Lima
+ILH-0009,2026-11-11,A18005,45657000,custeio agricola,72900.0,aprovado,2026-11-25,Patrícia Lima
+ILH-0010,2026-11-13,A69938,45654000,capital de giro,30950.0,pendente doc,,Patrícia Lima
+ILH-0011,2026-11-13,A13802,45657000,custeio agricola,20650.0,aprovado,2026-11-23,João Pedro Alves
+ILH-0012,2026-12-07,A29090,45655000,capital de giro,35500.0,recusado,2026-12-11,Patrícia Lima
+ILH-0013,2026-11-24,A13681,45655000,credito pessoal,3350.0,recusado,2026-12-08,Patrícia Lima
+ILH-0014,2026-11-09,A39445,45654000,credito pessoal,22000.0,aprovado,2026-11-23,João Pedro Alves
+ILH-0015,2026-11-30,A92489,45655000,custeio agricola,31650.0,aprovado,2026-12-06,João Pedro Alves
+ILH-0016,2026-12-02,A20330,45653000,microcredito,4900.0,em analise,,João Pedro Alves
+ILH-0017,2026-11-12,A13997,45656000,financ. veiculos,65450.0,aprovado,2026-11-19,Patrícia Lima
+ILH-0018,2026-11-19,A45793,45656000,credito pessoal,23000.0,aprovado,2026-11-20,João Pedro Alves
+ILH-0019,2026-11-11,A92974,45657000,credito pessoal,5150.0,pendente doc,,Patrícia Lima
+ILH-0020,2026-11-23,A55343,45656000,microcredito,5700.0,pendente doc,,Patrícia Lima
+ILH-0021,2026-11-09,A94602,45656000,financ. veiculos,44300.0,aprovado,2026-11-17,João Pedro Alves
+ILH-0022,2026-11-11,A80093,45654000,credito pessoal,14450.0,aprovado,2026-11-13,João Pedro Alves
+ILH-0023,2026-11-06,A30084,45600000,custeio agricola,19850.0,aprovado,2026-11-18,João Pedro Alves
+ILH-0024,2026-12-01,A64901,1001000,microcredito,2700.0,aprovado,2026-12-10,Patrícia Lima
+ILH-0025,2026-11-30,A79456,45656000,credito pessoal,15700.0,aprovado,2026-12-08,Patrícia Lima
+ILH-0026,2026-11-04,A78334,45660000,credito pessoal,7050.0,em analise,,João Pedro Alves
+ILH-0027,2026-12-09,A83760,99999999,capital de giro,40200.0,em analise,,João Pedro Alves
+ILH-0028,2026-12-07,A64514,45660000,financ. veiculos,63150.0,aprovado,2026-12-09,João Pedro Alves
+ILH-0029,2026-11-05,A21082,45655000,microcredito,2700.0,em analise,,João Pedro Alves
+ILH-0030,2026-11-16,A82050,45656000,custeio agricola,110700.0,recusado,2026-11-28,Patrícia Lima
+ILH-0031,2026-12-01,A95253,99999999,capital de giro,71800.0,aprovado,2026-12-02,João Pedro Alves
+ILH-0032,2026-11-06,A43992,45656000,custeio agricola,24550.0,aprovado,2026-11-16,Patrícia Lima
+ILH-0033,2026-11-12,A16976,45660000,microcredito,6100.0,aprovado,2026-11-21,João Pedro Alves
+ILH-0034,2026-11-09,A98456,45656000,capital de giro,37500.0,aprovado,2026-11-16,Patrícia Lima
+ILH-0035,2026-11-16,A71356,99999999,custeio agricola,32300.0,aprovado,2026-11-21,Patrícia Lima
+ILH-0036,2026-11-10,A72175,45660000,custeio agricola,22800.0,recusado,2026-11-19,Patrícia Lima
+ILH-0037,2026-12-03,A75276,45658000,credito pessoal,9400.0,aprovado,2026-12-11,João Pedro Alves
+ILH-0038,2026-11-24,A25149,45654000,credito pessoal,9800.0,recusado,2026-11-25,João Pedro Alves
+ILH-0039,2026-12-10,A11374,45657000,microcredito,7600.0,em analise,,Patrícia Lima
+ILH-0040,2026-12-01,A89600,45654000,capital de giro,61550.0,aprovado,2026-12-09,João Pedro Alves
+ILH-0041,2026-12-11,A12659,45655000,custeio agricola,28350.0,em analise,,João Pedro Alves
+ILH-0042,2026-11-26,A52567,45654000,credito pessoal,23800.0,aprovado,2026-12-06,João Pedro Alves
+ILH-0043,2026-11-19,A91534,45656000,financ. veiculos,80000.0,aprovado,2026-12-03,João Pedro Alves
+ILH-0044,2026-11-12,A48596,45658000,credito pessoal,21800.0,aprovado,2026-11-16,João Pedro Alves
+ILH-0045,2026-11-23,A94481,45655000,capital de giro,58450.0,aprovado,2026-11-30,João Pedro Alves

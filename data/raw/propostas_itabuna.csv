@@ -1,0 +1,61 @@
+id_proposta;data_entrada;codigo_associado;cep;linha_credito;valor_solicitado;status;data_decisao;gerente
+ITB-0001;04/12/2026;A85047;45980-000;Custeio agrícola;R$ 67.750,00;Pendente documentação;;Rafael Souza
+ITB-0002;17/11/2026;A11505;45606-000;Financiamento de veículos;R$ 63.100,00;Aprovada;22/11/2026;Rafael Souza
+ITB-0003;18/11/2026;A77316;45606-000;Crédito pessoal;R$ 6.850,00;Pendente documentação;;Carla Mendes
+ITB-0004;07/12/2026;A50501;45607-000;Financiamento de veículos;R$ 30.850,00;Aprovada;11/12/2026;Carla Mendes
+ITB-0005;01/12/2026;A25263;45880-000;Financiamento de veículos;R$ 48.950,00;Aprovada;11/12/2026;Rafael Souza
+ITB-0006;10/12/2026;A83924;45606-000;Crédito pessoal;R$ 19.250,00;Aprovada;11/12/2026;Rafael Souza
+ITB-0007;08/12/2026;A91567;99999-999;Crédito pessoal;R$ 20.500,00;Aprovada;09/12/2026;Rafael Souza
+ITB-0008;16/11/2026;A81517;45606-000;Crédito pessoal;R$ 13.100,00;Aprovada;28/11/2026;Rafael Souza
+ITB-0009;23/11/2026;A66762;45606-000;Crédito pessoal;R$ 17.400,00;Recusada;05/12/2026;Carla Mendes
+ITB-0010;04/11/2026;A57177;45600-000;Capital de giro;R$ 28.850,00;Em análise;;Carla Mendes
+ITB-0011;04/12/2026;A48019;45600-185;Capital de giro;R$ 44.000,00;Aprovada;11/12/2026;Rafael Souza
+ITB-0012;30/11/2026;A33992;45606-000;Crédito pessoal;R$ 20.650,00;Em análise;;Rafael Souza
+ITB-0013;06/11/2026;A63911;45602-000;Financiamento de veículos;R$ 56.150,00;Pendente documentação;;Carla Mendes
+ITB-0014;02/11/2026;A36056;45880-000;Crédito pessoal;R$ 2.300,00;Aprovada;16/11/2026;Carla Mendes
+ITB-0015;07/12/2026;A51083;45600-185;Custeio agrícola;R$ 19.700,00;Recusada;11/12/2026;Rafael Souza
+ITB-0016;07/12/2026;A21066;01001-000;Crédito pessoal;R$ 23.550,00;Recusada;11/12/2026;Rafael Souza
+ITB-0017;09/12/2026;A35781;45607-000;Crédito pessoal;R$ 23.500,00;Aprovada;11/12/2026;Rafael Souza
+ITB-0018;06/11/2026;A13353;99999-999;Custeio agrícola;R$ 26.150,00;Aprovada;12/11/2026;Rafael Souza
+ITB-0019;23/11/2026;A32378;45880-000;Capital de giro;R$ 31.250,00;Aprovada;01/12/2026;Carla Mendes
+ITB-0020;11/12/2026;A81742;45600-185;Crédito pessoal;R$ 6.750,00;Em análise;;Rafael Souza
+ITB-0021;13/11/2026;A93997;45880-000;Custeio agrícola;R$ 82.950,00;Aprovada;27/11/2026;Carla Mendes
+ITB-0022;03/11/2026;A31022;44002-000;Crédito pessoal;R$ 17.600,00;Aprovada;16/11/2026;Carla Mendes
+ITB-0023;30/11/2026;A70806;45604-000;Capital de giro;R$ 39.750,00;Aprovada;03/12/2026;Rafael Souza
+ITB-0024;20/11/2026;A78773;45607-000;Microcrédito;R$ 6.700,00;Aprovada;28/11/2026;Rafael Souza
+ITB-0025;16/11/2026;A81442;45606-000;Financiamento de veículos;R$ 80.100,00;Aprovada;24/11/2026;Carla Mendes
+ITB-0026;12/11/2026;A91367;45600-185;Microcrédito;R$ 3.450,00;Recusada;25/11/2026;Rafael Souza
+ITB-0027;16/11/2026;A44565;45600-185;Crédito pessoal;R$ 15.050,00;Recusada;27/11/2026;Carla Mendes
+ITB-0028;05/11/2026;A76404;45600-185;Microcrédito;R$ 2.200,00;Recusada;08/11/2026;Rafael Souza
+ITB-0029;20/11/2026;A43691;45606-000;Capital de giro;R$ 68.600,00;Aprovada;25/11/2026;Rafael Souza
+ITB-0030;17/11/2026;A55915;45880-000;Microcrédito;R$ 1.400,00;Aprovada;28/11/2026;Rafael Souza
+ITB-0031;11/12/2026;A70643;45607-000;Financiamento de veículos;R$ 64.450,00;Aprovada;11/12/2026;Rafael Souza
+ITB-0032;25/11/2026;A56703;45880-000;Microcrédito;R$ 7.150,00;Recusada;30/11/2026;Carla Mendes
+ITB-0033;03/11/2026;A48920;99999-999;Financiamento de veículos;R$ 53.400,00;Aprovada;15/11/2026;Rafael Souza
+ITB-0034;07/12/2026;A31249;45600-185;Capital de giro;R$ 73.200,00;Aprovada;08/12/2026;Carla Mendes
+ITB-0035;24/11/2026;A85776;45606-000;Custeio agrícola;R$ 28.200,00;Pendente documentação;;Carla Mendes
+ITB-0036;17/11/2026;A13724;45607-000;Capital de giro;R$ 36.900,00;Recusada;30/11/2026;Rafael Souza
+ITB-0037;16/11/2026;A28174;45604-000;Microcrédito;R$ 6.500,00;Aprovada;24/11/2026;Carla Mendes
+ITB-0038;04/12/2026;A17373;45604-000;Financiamento de veículos;R$ 60.950,00;Aprovada;11/12/2026;Carla Mendes
+ITB-0039;05/11/2026;A62307;45630-000;Crédito pessoal;R$ 7.600,00;Recusada;19/11/2026;Rafael Souza
+ITB-0040;19/11/2026;A81931;45606-000;Microcrédito;R$ 2.650,00;Aprovada;25/11/2026;Rafael Souza
+ITB-0041;23/11/2026;A56456;45600-185;Microcrédito;R$ 5.700,00;Recusada;26/11/2026;Rafael Souza
+ITB-0042;09/11/2026;A23205;45630-000;Financiamento de veículos;R$ 66.550,00;Aprovada;14/11/2026;Carla Mendes
+ITB-0043;09/12/2026;A80645;45600-000;Crédito pessoal;R$ 21.550,00;Em análise;;Carla Mendes
+ITB-0044;11/11/2026;A87689;45630-000;Microcrédito;R$ 1.750,00;Aprovada;16/11/2026;Carla Mendes
+ITB-0045;07/12/2026;A92551;45630-000;Custeio agrícola;R$ 45.750,00;Aprovada;11/12/2026;Carla Mendes
+ITB-0046;30/11/2026;A32398;45607-000;Financiamento de veículos;R$ 67.100,00;Em análise;;Carla Mendes
+ITB-0047;12/11/2026;A59093;40010-000;Custeio agrícola;R$ 71.600,00;Aprovada;23/11/2026;Carla Mendes
+ITB-0048;11/11/2026;A24076;45600-000;Capital de giro;R$ 25.150,00;Aprovada;13/11/2026;Carla Mendes
+ITB-0049;09/11/2026;A42378;45607-000;Capital de giro;R$ 53.200,00;Pendente documentação;;Rafael Souza
+ITB-0050;09/12/2026;A74856;45600-185;Crédito pessoal;R$ 12.500,00;Em análise;;Rafael Souza
+ITB-0051;12/11/2026;A96120;45630-000;Capital de giro;R$ 56.350,00;Aprovada;18/11/2026;Rafael Souza
+ITB-0052;01/12/2026;A63700;45604-000;Capital de giro;R$ 22.350,00;Recusada;07/12/2026;Rafael Souza
+ITB-0053;08/12/2026;A51947;45600-185;Custeio agrícola;R$ 61.400,00;Aprovada;11/12/2026;Rafael Souza
+ITB-0054;11/11/2026;A45115;99999-999;Financiamento de veículos;R$ 53.900,00;Aprovada;17/11/2026;Rafael Souza
+ITB-0055;27/11/2026;A99020;45600-185;Crédito pessoal;R$ 16.550,00;Recusada;08/12/2026;Rafael Souza
+ITB-0056;07/12/2026;A32671;45606-000;Microcrédito;R$ 6.950,00;Aprovada;11/12/2026;Carla Mendes
+ITB-0057;10/11/2026;A72382;45880-000;Capital de giro;R$ 59.100,00;Recusada;17/11/2026;Rafael Souza
+ITB-0058;16/11/2026;A37423;45880-000;Capital de giro;R$ 12.600,00;Recusada;21/11/2026;Rafael Souza
+ITB-0059;25/11/2026;A30424;45600-185;Crédito pessoal;R$ 16.300,00;Recusada;04/12/2026;Rafael Souza
+ITB-0060;16/11/2026;A78393;45606-000;Microcrédito;R$ 7.600,00;Aprovada;21/11/2026;Carla Mendes
