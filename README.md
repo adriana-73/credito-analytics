@@ -103,7 +103,7 @@ vale-do-cacau-credito-analytics/
 | Crédito pessoal | 33 | 2,79 |
 
 ### Painel Executivo
-![Painel Executivo](https://github.com/adriana-73/vale-do-cacau-credito-analytics/blob/main/reports/painel_indicadores_parte4.png?raw=true)
+<img src="reports/painel_indicadores_parte4.png" alt="Painel Executivo - Sicredi Vale do Cacau" width="100%" />
 
 * Padronização de colunas e textos: remoção de espaços extras, normalização de caixa e mapeamento de domínios antes de agregações.
 * Duplicidades e valores nulos: identificação e tratamento de registros duplicados e campos ausentes com registro de auditoria antes das análises.
