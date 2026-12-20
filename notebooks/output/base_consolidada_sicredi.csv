@@ -1,0 +1,142 @@
+﻿id_proposta;data_entrada;associado;cep;linha;valor_solicitado;status;data_decisao;gerente;agencia;cep_limpo;municipio;uf;status_cep;classificacao_area;status_norm;tempo_decisao_dias_corridos;dias_uteis_em_aberto
+ITB-0001;2026-12-04 00:00:00;A85047;45980-000;Custeio agrícola;67750.0;PENDENTE DOCUMENTAÇÃO;;Rafael Souza;Itabuna;45980000;Prado;BA;valido;fora da área de ação;PENDENTE DOCUMENTAÇÃO;;5
+ITB-0002;2026-11-17 00:00:00;A11505;45606-000;Financiamento de veículos;63100.0;APROVADA;2026-11-22 00:00:00;Rafael Souza;Itabuna;45606000;Itabuna;BA;valido;dentro da área de ação;APROVADA;5.0;18
+ITB-0003;2026-11-18 00:00:00;A77316;45606-000;Crédito pessoal;6850.0;PENDENTE DOCUMENTAÇÃO;;Carla Mendes;Itabuna;45606000;Itabuna;BA;valido;dentro da área de ação;PENDENTE DOCUMENTAÇÃO;;17
+ITB-0004;2026-12-07 00:00:00;A50501;45607-000;Financiamento de veículos;30850.0;APROVADA;2026-12-11 00:00:00;Carla Mendes;Itabuna;45607000;Itabuna;BA;valido;dentro da área de ação;APROVADA;4.0;4
+ITB-0005;2026-12-01 00:00:00;A25263;45880-000;Financiamento de veículos;48950.0;APROVADA;2026-12-11 00:00:00;Rafael Souza;Itabuna;45880000;Camacan;BA;valido;dentro da área de ação;APROVADA;10.0;8
+ITB-0006;2026-12-10 00:00:00;A83924;45606-000;Crédito pessoal;19250.0;APROVADA;2026-12-11 00:00:00;Rafael Souza;Itabuna;45606000;Itabuna;BA;valido;dentro da área de ação;APROVADA;1.0;1
+ITB-0007;2026-12-08 00:00:00;A91567;99999-999;Crédito pessoal;20500.0;APROVADA;2026-12-09 00:00:00;Rafael Souza;Itabuna;99999999;Não informado;Não informado;nao_encontrado;CEP inválido;APROVADA;1.0;3
+ITB-0008;2026-11-16 00:00:00;A81517;45606-000;Crédito pessoal;13100.0;APROVADA;2026-11-28 00:00:00;Rafael Souza;Itabuna;45606000;Itabuna;BA;valido;dentro da área de ação;APROVADA;12.0;19
+ITB-0009;2026-11-23 00:00:00;A66762;45606-000;Crédito pessoal;17400.0;RECUSADA;2026-12-05 00:00:00;Carla Mendes;Itabuna;45606000;Itabuna;BA;valido;dentro da área de ação;RECUSADA;12.0;14
+ITB-0010;2026-11-04 00:00:00;A57177;45600-000;Capital de giro;28850.0;EM ANÁLISE;;Carla Mendes;Itabuna;45600000;Não informado;Não informado;nao_encontrado;CEP inválido;EM ANÁLISE;;27
+ITB-0011;2026-12-04 00:00:00;A48019;45600-185;Capital de giro;44000.0;APROVADA;2026-12-11 00:00:00;Rafael Souza;Itabuna;45600185;Itabuna;BA;valido;dentro da área de ação;APROVADA;7.0;5
+ITB-0012;2026-11-30 00:00:00;A33992;45606-000;Crédito pessoal;20650.0;EM ANÁLISE;;Rafael Souza;Itabuna;45606000;Itabuna;BA;valido;dentro da área de ação;EM ANÁLISE;;9
+ITB-0013;2026-11-06 00:00:00;A63911;45602-000;Financiamento de veículos;56150.0;PENDENTE DOCUMENTAÇÃO;;Carla Mendes;Itabuna;45602000;Itabuna;BA;valido;dentro da área de ação;PENDENTE DOCUMENTAÇÃO;;25
+ITB-0014;2026-11-02 00:00:00;A36056;45880-000;Crédito pessoal;2300.0;APROVADA;2026-11-16 00:00:00;Carla Mendes;Itabuna;45880000;Camacan;BA;valido;dentro da área de ação;APROVADA;14.0;29
+ITB-0015;2026-12-07 00:00:00;A51083;45600-185;Custeio agrícola;19700.0;RECUSADA;2026-12-11 00:00:00;Rafael Souza;Itabuna;45600185;Itabuna;BA;valido;dentro da área de ação;RECUSADA;4.0;4
+ITB-0016;2026-12-07 00:00:00;A21066;01001-000;Crédito pessoal;23550.0;RECUSADA;2026-12-11 00:00:00;Rafael Souza;Itabuna;01001000;São Paulo;SP;valido;fora da área de ação;RECUSADA;4.0;4
+ITB-0017;2026-12-09 00:00:00;A35781;45607-000;Crédito pessoal;23500.0;APROVADA;2026-12-11 00:00:00;Rafael Souza;Itabuna;45607000;Itabuna;BA;valido;dentro da área de ação;APROVADA;2.0;2
+ITB-0018;2026-11-06 00:00:00;A13353;99999-999;Custeio agrícola;26150.0;APROVADA;2026-11-12 00:00:00;Rafael Souza;Itabuna;99999999;Não informado;Não informado;nao_encontrado;CEP inválido;APROVADA;6.0;25
+ITB-0019;2026-11-23 00:00:00;A32378;45880-000;Capital de giro;31250.0;APROVADA;2026-12-01 00:00:00;Carla Mendes;Itabuna;45880000;Camacan;BA;valido;dentro da área de ação;APROVADA;8.0;14
+ITB-0020;2026-12-11 00:00:00;A81742;45600-185;Crédito pessoal;6750.0;EM ANÁLISE;;Rafael Souza;Itabuna;45600185;Itabuna;BA;valido;dentro da área de ação;EM ANÁLISE;;0
+ITB-0021;2026-11-13 00:00:00;A93997;45880-000;Custeio agrícola;82950.0;APROVADA;2026-11-27 00:00:00;Carla Mendes;Itabuna;45880000;Camacan;BA;valido;dentro da área de ação;APROVADA;14.0;20
+ITB-0022;2026-11-03 00:00:00;A31022;44002-000;Crédito pessoal;17600.0;APROVADA;2026-11-16 00:00:00;Carla Mendes;Itabuna;44002000;Feira de Santana;BA;valido;fora da área de ação;APROVADA;13.0;28
+ITB-0023;2026-11-30 00:00:00;A70806;45604-000;Capital de giro;39750.0;APROVADA;2026-12-03 00:00:00;Rafael Souza;Itabuna;45604000;Itabuna;BA;valido;dentro da área de ação;APROVADA;3.0;9
+ITB-0024;2026-11-20 00:00:00;A78773;45607-000;Microcrédito;6700.0;APROVADA;2026-11-28 00:00:00;Rafael Souza;Itabuna;45607000;Itabuna;BA;valido;dentro da área de ação;APROVADA;8.0;15
+ITB-0025;2026-11-16 00:00:00;A81442;45606-000;Financiamento de veículos;80100.0;APROVADA;2026-11-24 00:00:00;Carla Mendes;Itabuna;45606000;Itabuna;BA;valido;dentro da área de ação;APROVADA;8.0;19
+ITB-0026;2026-11-12 00:00:00;A91367;45600-185;Microcrédito;3450.0;RECUSADA;2026-11-25 00:00:00;Rafael Souza;Itabuna;45600185;Itabuna;BA;valido;dentro da área de ação;RECUSADA;13.0;21
+ITB-0027;2026-11-16 00:00:00;A44565;45600-185;Crédito pessoal;15050.0;RECUSADA;2026-11-27 00:00:00;Carla Mendes;Itabuna;45600185;Itabuna;BA;valido;dentro da área de ação;RECUSADA;11.0;19
+ITB-0028;2026-11-05 00:00:00;A76404;45600-185;Microcrédito;2200.0;RECUSADA;2026-11-08 00:00:00;Rafael Souza;Itabuna;45600185;Itabuna;BA;valido;dentro da área de ação;RECUSADA;3.0;26
+ITB-0029;2026-11-20 00:00:00;A43691;45606-000;Capital de giro;68600.0;APROVADA;2026-11-25 00:00:00;Rafael Souza;Itabuna;45606000;Itabuna;BA;valido;dentro da área de ação;APROVADA;5.0;15
+ITB-0030;2026-11-17 00:00:00;A55915;45880-000;Microcrédito;1400.0;APROVADA;2026-11-28 00:00:00;Rafael Souza;Itabuna;45880000;Camacan;BA;valido;dentro da área de ação;APROVADA;11.0;18
+ITB-0031;2026-12-11 00:00:00;A70643;45607-000;Financiamento de veículos;64450.0;APROVADA;2026-12-11 00:00:00;Rafael Souza;Itabuna;45607000;Itabuna;BA;valido;dentro da área de ação;APROVADA;0.0;0
+ITB-0032;2026-11-25 00:00:00;A56703;45880-000;Microcrédito;7150.0;RECUSADA;2026-11-30 00:00:00;Carla Mendes;Itabuna;45880000;Camacan;BA;valido;dentro da área de ação;RECUSADA;5.0;12
+ITB-0033;2026-11-03 00:00:00;A48920;99999-999;Financiamento de veículos;53400.0;APROVADA;2026-11-15 00:00:00;Rafael Souza;Itabuna;99999999;Não informado;Não informado;nao_encontrado;CEP inválido;APROVADA;12.0;28
+ITB-0034;2026-12-07 00:00:00;A31249;45600-185;Capital de giro;73200.0;APROVADA;2026-12-08 00:00:00;Carla Mendes;Itabuna;45600185;Itabuna;BA;valido;dentro da área de ação;APROVADA;1.0;4
+ITB-0035;2026-11-24 00:00:00;A85776;45606-000;Custeio agrícola;28200.0;PENDENTE DOCUMENTAÇÃO;;Carla Mendes;Itabuna;45606000;Itabuna;BA;valido;dentro da área de ação;PENDENTE DOCUMENTAÇÃO;;13
+ITB-0036;2026-11-17 00:00:00;A13724;45607-000;Capital de giro;36900.0;RECUSADA;2026-11-30 00:00:00;Rafael Souza;Itabuna;45607000;Itabuna;BA;valido;dentro da área de ação;RECUSADA;13.0;18
+ITB-0037;2026-11-16 00:00:00;A28174;45604-000;Microcrédito;6500.0;APROVADA;2026-11-24 00:00:00;Carla Mendes;Itabuna;45604000;Itabuna;BA;valido;dentro da área de ação;APROVADA;8.0;19
+ITB-0038;2026-12-04 00:00:00;A17373;45604-000;Financiamento de veículos;60950.0;APROVADA;2026-12-11 00:00:00;Carla Mendes;Itabuna;45604000;Itabuna;BA;valido;dentro da área de ação;APROVADA;7.0;5
+ITB-0039;2026-11-05 00:00:00;A62307;45630-000;Crédito pessoal;7600.0;RECUSADA;2026-11-19 00:00:00;Rafael Souza;Itabuna;45630000;Itajuípe;BA;valido;dentro da área de ação;RECUSADA;14.0;26
+ITB-0040;2026-11-19 00:00:00;A81931;45606-000;Microcrédito;2650.0;APROVADA;2026-11-25 00:00:00;Rafael Souza;Itabuna;45606000;Itabuna;BA;valido;dentro da área de ação;APROVADA;6.0;16
+ITB-0041;2026-11-23 00:00:00;A56456;45600-185;Microcrédito;5700.0;RECUSADA;2026-11-26 00:00:00;Rafael Souza;Itabuna;45600185;Itabuna;BA;valido;dentro da área de ação;RECUSADA;3.0;14
+ITB-0042;2026-11-09 00:00:00;A23205;45630-000;Financiamento de veículos;66550.0;APROVADA;2026-11-14 00:00:00;Carla Mendes;Itabuna;45630000;Itajuípe;BA;valido;dentro da área de ação;APROVADA;5.0;24
+ITB-0043;2026-12-09 00:00:00;A80645;45600-000;Crédito pessoal;21550.0;EM ANÁLISE;;Carla Mendes;Itabuna;45600000;Não informado;Não informado;nao_encontrado;CEP inválido;EM ANÁLISE;;2
+ITB-0044;2026-11-11 00:00:00;A87689;45630-000;Microcrédito;1750.0;APROVADA;2026-11-16 00:00:00;Carla Mendes;Itabuna;45630000;Itajuípe;BA;valido;dentro da área de ação;APROVADA;5.0;22
+ITB-0045;2026-12-07 00:00:00;A92551;45630-000;Custeio agrícola;45750.0;APROVADA;2026-12-11 00:00:00;Carla Mendes;Itabuna;45630000;Itajuípe;BA;valido;dentro da área de ação;APROVADA;4.0;4
+ITB-0046;2026-11-30 00:00:00;A32398;45607-000;Financiamento de veículos;67100.0;EM ANÁLISE;;Carla Mendes;Itabuna;45607000;Itabuna;BA;valido;dentro da área de ação;EM ANÁLISE;;9
+ITB-0047;2026-11-12 00:00:00;A59093;40010-000;Custeio agrícola;71600.0;APROVADA;2026-11-23 00:00:00;Carla Mendes;Itabuna;40010000;Salvador;BA;valido;fora da área de ação;APROVADA;11.0;21
+ITB-0048;2026-11-11 00:00:00;A24076;45600-000;Capital de giro;25150.0;APROVADA;2026-11-13 00:00:00;Carla Mendes;Itabuna;45600000;Não informado;Não informado;nao_encontrado;CEP inválido;APROVADA;2.0;22
+ITB-0049;2026-11-09 00:00:00;A42378;45607-000;Capital de giro;53200.0;PENDENTE DOCUMENTAÇÃO;;Rafael Souza;Itabuna;45607000;Itabuna;BA;valido;dentro da área de ação;PENDENTE DOCUMENTAÇÃO;;24
+ITB-0050;2026-12-09 00:00:00;A74856;45600-185;Crédito pessoal;12500.0;EM ANÁLISE;;Rafael Souza;Itabuna;45600185;Itabuna;BA;valido;dentro da área de ação;EM ANÁLISE;;2
+ITB-0051;2026-11-12 00:00:00;A96120;45630-000;Capital de giro;56350.0;APROVADA;2026-11-18 00:00:00;Rafael Souza;Itabuna;45630000;Itajuípe;BA;valido;dentro da área de ação;APROVADA;6.0;21
+ITB-0052;2026-12-01 00:00:00;A63700;45604-000;Capital de giro;22350.0;RECUSADA;2026-12-07 00:00:00;Rafael Souza;Itabuna;45604000;Itabuna;BA;valido;dentro da área de ação;RECUSADA;6.0;8
+ITB-0053;2026-12-08 00:00:00;A51947;45600-185;Custeio agrícola;61400.0;APROVADA;2026-12-11 00:00:00;Rafael Souza;Itabuna;45600185;Itabuna;BA;valido;dentro da área de ação;APROVADA;3.0;3
+ITB-0054;2026-11-11 00:00:00;A45115;99999-999;Financiamento de veículos;53900.0;APROVADA;2026-11-17 00:00:00;Rafael Souza;Itabuna;99999999;Não informado;Não informado;nao_encontrado;CEP inválido;APROVADA;6.0;22
+ITB-0055;2026-11-27 00:00:00;A99020;45600-185;Crédito pessoal;16550.0;RECUSADA;2026-12-08 00:00:00;Rafael Souza;Itabuna;45600185;Itabuna;BA;valido;dentro da área de ação;RECUSADA;11.0;10
+ITB-0056;2026-12-07 00:00:00;A32671;45606-000;Microcrédito;6950.0;APROVADA;2026-12-11 00:00:00;Carla Mendes;Itabuna;45606000;Itabuna;BA;valido;dentro da área de ação;APROVADA;4.0;4
+ITB-0057;2026-11-10 00:00:00;A72382;45880-000;Capital de giro;59100.0;RECUSADA;2026-11-17 00:00:00;Rafael Souza;Itabuna;45880000;Camacan;BA;valido;dentro da área de ação;RECUSADA;7.0;23
+ITB-0058;2026-11-16 00:00:00;A37423;45880-000;Capital de giro;12600.0;RECUSADA;2026-11-21 00:00:00;Rafael Souza;Itabuna;45880000;Camacan;BA;valido;dentro da área de ação;RECUSADA;5.0;19
+ITB-0059;2026-11-25 00:00:00;A30424;45600-185;Crédito pessoal;16300.0;RECUSADA;2026-12-04 00:00:00;Rafael Souza;Itabuna;45600185;Itabuna;BA;valido;dentro da área de ação;RECUSADA;9.0;12
+ITB-0060;2026-11-16 00:00:00;A78393;45606-000;Microcrédito;7600.0;APROVADA;2026-11-21 00:00:00;Carla Mendes;Itabuna;45606000;Itabuna;BA;valido;dentro da área de ação;APROVADA;5.0;19
+ILH-0001;2026-11-30 00:00:00;A96230;45600000;Custeio agrícola;434500.0;RECUSADA;2026-09-12 00:00:00;João Pedro Alves;Ilhéus;45600000;Não informado;Não informado;nao_encontrado;CEP inválido;RECUSADA;-79.0;9
+ILH-0002;2026-02-12 00:00:00;A94357;45653000;Capital de giro;322500.0;EM ANÁLISE;;João Pedro Alves;Ilhéus;45653000;Ilhéus;BA;valido;dentro da área de ação;EM ANÁLISE;;216
+ILH-0003;2026-11-25 00:00:00;A77147;45655000;Custeio agrícola;654500.0;EM ANÁLISE;;João Pedro Alves;Ilhéus;45655000;Ilhéus;BA;valido;dentro da área de ação;EM ANÁLISE;;12
+ILH-0004;2026-11-30 00:00:00;A79765;45658000;Capital de giro;507000.0;RECUSADA;2026-11-12 00:00:00;João Pedro Alves;Ilhéus;45658000;Ilhéus;BA;valido;dentro da área de ação;RECUSADA;-18.0;9
+ILH-0005;2026-04-12 00:00:00;A57196;45655000;Microcrédito;53000.0;RECUSADA;2026-11-12 00:00:00;Patrícia Lima;Ilhéus;45655000;Ilhéus;BA;valido;dentro da área de ação;RECUSADA;214.0;174
+ILH-0006;2026-11-13 00:00:00;A92646;45600000;Custeio agrícola;740000.0;PENDENTE DOCUMENTAÇÃO;;Patrícia Lima;Ilhéus;45600000;Não informado;Não informado;nao_encontrado;CEP inválido;PENDENTE DOCUMENTAÇÃO;;20
+ILH-0007;2026-03-11 00:00:00;A77329;44002000;Microcrédito;78500.0;APROVADA;2026-12-11 00:00:00;Patrícia Lima;Ilhéus;44002000;Feira de Santana;BA;valido;fora da área de ação;APROVADA;275.0;197
+ILH-0008;2026-03-12 00:00:00;A61380;45658000;Financiamento de veículos;426000.0;RECUSADA;2026-11-12 00:00:00;Patrícia Lima;Ilhéus;45658000;Ilhéus;BA;valido;dentro da área de ação;RECUSADA;245.0;196
+ILH-0009;2026-11-11 00:00:00;A18005;45657000;Custeio agrícola;729000.0;APROVADA;2026-11-25 00:00:00;Patrícia Lima;Ilhéus;45657000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;14.0;22
+ILH-0010;2026-11-13 00:00:00;A69938;45654000;Capital de giro;309500.0;PENDENTE DOCUMENTAÇÃO;;Patrícia Lima;Ilhéus;45654000;Ilhéus;BA;valido;dentro da área de ação;PENDENTE DOCUMENTAÇÃO;;20
+ILH-0011;2026-11-13 00:00:00;A13802;45657000;Custeio agrícola;206500.0;APROVADA;2026-11-23 00:00:00;João Pedro Alves;Ilhéus;45657000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;10.0;20
+ILH-0012;2026-07-12 00:00:00;A29090;45655000;Capital de giro;355000.0;RECUSADA;2026-11-12 00:00:00;Patrícia Lima;Ilhéus;45655000;Ilhéus;BA;valido;dentro da área de ação;RECUSADA;123.0;109
+ILH-0013;2026-11-24 00:00:00;A13681;45655000;Crédito pessoal;33500.0;RECUSADA;2026-08-12 00:00:00;Patrícia Lima;Ilhéus;45655000;Ilhéus;BA;valido;dentro da área de ação;RECUSADA;-104.0;13
+ILH-0014;2026-09-11 00:00:00;A39445;45654000;Crédito pessoal;220000.0;APROVADA;2026-11-23 00:00:00;João Pedro Alves;Ilhéus;45654000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;73.0;65
+ILH-0015;2026-11-30 00:00:00;A92489;45655000;Custeio agrícola;316500.0;APROVADA;2026-06-12 00:00:00;João Pedro Alves;Ilhéus;45655000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;-171.0;9
+ILH-0016;2026-02-12 00:00:00;A20330;45653000;Microcrédito;49000.0;EM ANÁLISE;;João Pedro Alves;Ilhéus;45653000;Ilhéus;BA;valido;dentro da área de ação;EM ANÁLISE;;216
+ILH-0017;2026-12-11 00:00:00;A13997;45656000;Financiamento de veículos;654500.0;APROVADA;2026-11-19 00:00:00;Patrícia Lima;Ilhéus;45656000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;-22.0;0
+ILH-0018;2026-11-19 00:00:00;A45793;45656000;Crédito pessoal;230000.0;APROVADA;2026-11-20 00:00:00;João Pedro Alves;Ilhéus;45656000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;1.0;16
+ILH-0019;2026-11-11 00:00:00;A92974;45657000;Crédito pessoal;51500.0;PENDENTE DOCUMENTAÇÃO;;Patrícia Lima;Ilhéus;45657000;Ilhéus;BA;valido;dentro da área de ação;PENDENTE DOCUMENTAÇÃO;;22
+ILH-0020;2026-11-23 00:00:00;A55343;45656000;Microcrédito;57000.0;PENDENTE DOCUMENTAÇÃO;;Patrícia Lima;Ilhéus;45656000;Ilhéus;BA;valido;dentro da área de ação;PENDENTE DOCUMENTAÇÃO;;14
+ILH-0021;2026-09-11 00:00:00;A94602;45656000;Financiamento de veículos;443000.0;APROVADA;2026-11-17 00:00:00;João Pedro Alves;Ilhéus;45656000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;67.0;65
+ILH-0022;2026-11-11 00:00:00;A80093;45654000;Crédito pessoal;144500.0;APROVADA;2026-11-13 00:00:00;João Pedro Alves;Ilhéus;45654000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;2.0;22
+ILH-0023;2026-06-11 00:00:00;A30084;45600000;Custeio agrícola;198500.0;APROVADA;2026-11-18 00:00:00;João Pedro Alves;Ilhéus;45600000;Não informado;Não informado;nao_encontrado;CEP inválido;APROVADA;160.0;131
+ILH-0024;2026-01-12 00:00:00;A64901;1001000;Microcrédito;27000.0;APROVADA;2026-10-12 00:00:00;Patrícia Lima;Ilhéus;1001000;Não informado;Não informado;cep_invalido_ou_nulo;CEP inválido;APROVADA;273.0;239
+ILH-0025;2026-11-30 00:00:00;A79456;45656000;Crédito pessoal;157000.0;APROVADA;2026-08-12 00:00:00;Patrícia Lima;Ilhéus;45656000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;-110.0;9
+ILH-0026;2026-04-11 00:00:00;A78334;45660000;Crédito pessoal;70500.0;EM ANÁLISE;;João Pedro Alves;Ilhéus;45660000;Ilhéus;BA;valido;dentro da área de ação;EM ANÁLISE;;174
+ILH-0027;2026-09-12 00:00:00;A83760;99999999;Capital de giro;402000.0;EM ANÁLISE;;João Pedro Alves;Ilhéus;99999999;Não informado;Não informado;nao_encontrado;CEP inválido;EM ANÁLISE;;64
+ILH-0028;2026-07-12 00:00:00;A64514;45660000;Financiamento de veículos;631500.0;APROVADA;2026-09-12 00:00:00;João Pedro Alves;Ilhéus;45660000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;62.0;109
+ILH-0029;2026-05-11 00:00:00;A21082;45655000;Microcrédito;27000.0;EM ANÁLISE;;João Pedro Alves;Ilhéus;45655000;Ilhéus;BA;valido;dentro da área de ação;EM ANÁLISE;;154
+ILH-0030;2026-11-16 00:00:00;A82050;45656000;Custeio agrícola;1107000.0;RECUSADA;2026-11-28 00:00:00;Patrícia Lima;Ilhéus;45656000;Ilhéus;BA;valido;dentro da área de ação;RECUSADA;12.0;19
+ILH-0031;2026-01-12 00:00:00;A95253;99999999;Capital de giro;718000.0;APROVADA;2026-02-12 00:00:00;João Pedro Alves;Ilhéus;99999999;Não informado;Não informado;nao_encontrado;CEP inválido;APROVADA;31.0;239
+ILH-0032;2026-06-11 00:00:00;A43992;45656000;Custeio agrícola;245500.0;APROVADA;2026-11-16 00:00:00;Patrícia Lima;Ilhéus;45656000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;158.0;131
+ILH-0033;2026-12-11 00:00:00;A16976;45660000;Microcrédito;61000.0;APROVADA;2026-11-21 00:00:00;João Pedro Alves;Ilhéus;45660000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;-20.0;0
+ILH-0034;2026-09-11 00:00:00;A98456;45656000;Capital de giro;375000.0;APROVADA;2026-11-16 00:00:00;Patrícia Lima;Ilhéus;45656000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;66.0;65
+ILH-0035;2026-11-16 00:00:00;A71356;99999999;Custeio agrícola;323000.0;APROVADA;2026-11-21 00:00:00;Patrícia Lima;Ilhéus;99999999;Não informado;Não informado;nao_encontrado;CEP inválido;APROVADA;5.0;19
+ILH-0036;2026-10-11 00:00:00;A72175;45660000;Custeio agrícola;228000.0;RECUSADA;2026-11-19 00:00:00;Patrícia Lima;Ilhéus;45660000;Ilhéus;BA;valido;dentro da área de ação;RECUSADA;39.0;44
+ILH-0037;2026-03-12 00:00:00;A75276;45658000;Crédito pessoal;94000.0;APROVADA;2026-11-12 00:00:00;João Pedro Alves;Ilhéus;45658000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;245.0;196
+ILH-0038;2026-11-24 00:00:00;A25149;45654000;Crédito pessoal;98000.0;RECUSADA;2026-11-25 00:00:00;João Pedro Alves;Ilhéus;45654000;Ilhéus;BA;valido;dentro da área de ação;RECUSADA;1.0;13
+ILH-0039;2026-10-12 00:00:00;A11374;45657000;Microcrédito;76000.0;EM ANÁLISE;;Patrícia Lima;Ilhéus;45657000;Ilhéus;BA;valido;dentro da área de ação;EM ANÁLISE;;44
+ILH-0040;2026-01-12 00:00:00;A89600;45654000;Capital de giro;615500.0;APROVADA;2026-09-12 00:00:00;João Pedro Alves;Ilhéus;45654000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;243.0;239
+ILH-0041;2026-11-12 00:00:00;A12659;45655000;Custeio agrícola;283500.0;EM ANÁLISE;;João Pedro Alves;Ilhéus;45655000;Ilhéus;BA;valido;dentro da área de ação;EM ANÁLISE;;21
+ILH-0042;2026-11-26 00:00:00;A52567;45654000;Crédito pessoal;238000.0;APROVADA;2026-06-12 00:00:00;João Pedro Alves;Ilhéus;45654000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;-167.0;11
+ILH-0043;2026-11-19 00:00:00;A91534;45656000;Financiamento de veículos;800000.0;APROVADA;2026-03-12 00:00:00;João Pedro Alves;Ilhéus;45656000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;-252.0;16
+ILH-0044;2026-12-11 00:00:00;A48596;45658000;Crédito pessoal;218000.0;APROVADA;2026-11-16 00:00:00;João Pedro Alves;Ilhéus;45658000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;-25.0;0
+ILH-0045;2026-11-23 00:00:00;A94481;45655000;Capital de giro;584500.0;APROVADA;2026-11-30 00:00:00;João Pedro Alves;Ilhéus;45655000;Ilhéus;BA;valido;dentro da área de ação;APROVADA;7.0;14
+JEQ-0001;2026-12-07 00:00:00;A41793;45203130.0;Custeio agrícola;7265.0;APROVADA;2026-12-11 00:00:00;Fernanda Rocha;Jequié;45203130;Jequié;BA;valido;dentro da área de ação;APROVADA;4.0;4
+JEQ-0002;2026-12-11 00:00:00;A97836;45203130.0;Crédito pessoal;285.0;PENDENTE DOCUMENTAÇÃO;;Fernanda Rocha;Jequié;45203130;Jequié;BA;valido;dentro da área de ação;PENDENTE DOCUMENTAÇÃO;;0
+JEQ-0003;2026-12-03 00:00:00;A77349;45204000.0;Crédito pessoal;1065.0;RECUSADA;2026-12-11 00:00:00;Marcos Oliveira;Jequié;45204000;Jequié;BA;valido;dentro da área de ação;RECUSADA;8.0;6
+JEQ-0004;2026-11-16 00:00:00;A97140;;Crédito pessoal;2125.0;RECUSADA;2026-11-25 00:00:00;Marcos Oliveira;Jequié;;Não informado;Não informado;cep_invalido_ou_nulo;CEP vazio;RECUSADA;9.0;19
+JEQ-0005;2026-11-26 00:00:00;A57737;45204000.0;Financiamento de veículos;478.0;APROVADA;2026-12-05 00:00:00;Fernanda Rocha;Jequié;45204000;Jequié;BA;valido;dentro da área de ação;APROVADA;9.0;11
+JEQ-0007;2026-12-07 00:00:00;A88838;45203130.0;Crédito pessoal;106.0;APROVADA;2026-12-11 00:00:00;Marcos Oliveira;Jequié;45203130;Jequié;BA;valido;dentro da área de ação;APROVADA;4.0;4
+JEQ-0008;2026-11-09 00:00:00;A54794;45200970.0;Crédito pessoal;2485.0;APROVADA;2026-11-10 00:00:00;Fernanda Rocha;Jequié;45200970;Jequié;BA;valido;dentro da área de ação;APROVADA;1.0;24
+JEQ-0009;2026-11-09 00:00:00;A54680;45203130.0;Crédito pessoal;115.0;APROVADA;2026-11-22 00:00:00;Fernanda Rocha;Jequié;45203130;Jequié;BA;valido;dentro da área de ação;APROVADA;13.0;24
+JEQ-0010;2026-11-11 00:00:00;A27162;45980000.0;Custeio agrícola;514.0;PENDENTE DOCUMENTAÇÃO;;Fernanda Rocha;Jequié;45980000;Prado;BA;valido;fora da área de ação;PENDENTE DOCUMENTAÇÃO;;22
+JEQ-0011;2026-11-06 00:00:00;A16166;45200970.0;Custeio agrícola;637.0;APROVADA;2026-11-14 00:00:00;Marcos Oliveira;Jequié;45200970;Jequié;BA;valido;dentro da área de ação;APROVADA;8.0;25
+JEQ-0012;2026-11-18 00:00:00;A11437;;Custeio agrícola;8225.0;APROVADA;2026-11-25 00:00:00;Fernanda Rocha;Jequié;;Não informado;Não informado;cep_invalido_ou_nulo;CEP vazio;APROVADA;7.0;17
+JEQ-0013;2026-11-18 00:00:00;A19936;45203000.0;Crédito pessoal;202.0;APROVADA;2026-11-20 00:00:00;Marcos Oliveira;Jequié;45203000;Jequié;BA;valido;dentro da área de ação;APROVADA;2.0;17
+JEQ-0014;2026-12-11 00:00:00;A50733;45204000.0;Microcrédito;16.0;APROVADA;2026-12-11 00:00:00;Fernanda Rocha;Jequié;45204000;Jequié;BA;valido;dentro da área de ação;APROVADA;0.0;0
+JEQ-0016;2026-11-18 00:00:00;A31362;45203130.0;Capital de giro;6965.0;PENDENTE DOCUMENTAÇÃO;;Marcos Oliveira;Jequié;45203130;Jequié;BA;valido;dentro da área de ação;PENDENTE DOCUMENTAÇÃO;;17
+JEQ-0017;2026-11-18 00:00:00;A88757;45201970.0;Financiamento de veículos;451.0;EM ANÁLISE;;Marcos Oliveira;Jequié;45201970;Jequié;BA;valido;dentro da área de ação;EM ANÁLISE;;17
+JEQ-0018;2026-11-09 00:00:00;A59327;45204000.0;Crédito pessoal;1875.0;APROVADA;2026-11-16 00:00:00;Fernanda Rocha;Jequié;45204000;Jequié;BA;valido;dentro da área de ação;APROVADA;7.0;24
+JEQ-0019;2026-11-30 00:00:00;A11893;45203000.0;Microcrédito;71.0;APROVADA;2026-12-06 00:00:00;Marcos Oliveira;Jequié;45203000;Jequié;BA;valido;dentro da área de ação;APROVADA;6.0;9
+JEQ-0020;2026-11-18 00:00:00;A13032;45204000.0;Capital de giro;3455.0;APROVADA;2026-11-25 00:00:00;Marcos Oliveira;Jequié;45204000;Jequié;BA;valido;dentro da área de ação;APROVADA;7.0;17
+JEQ-0021;2026-11-05 00:00:00;A43733;45700000.0;Crédito pessoal;1455.0;APROVADA;2026-11-03 00:00:00;Fernanda Rocha;Jequié;45700000;Itapetinga;BA;valido;dentro da área de ação;APROVADA;-2.0;26
+JEQ-0022;2026-11-16 00:00:00;A23517;45600000.0;Custeio agrícola;2105.0;RECUSADA;2026-11-30 00:00:00;Fernanda Rocha;Jequié;45600000;Não informado;Não informado;nao_encontrado;CEP inválido;RECUSADA;14.0;19
+JEQ-0023;2026-11-30 00:00:00;A87239;40010000.0;Capital de giro;1755.0;RECUSADA;2026-12-02 00:00:00;Marcos Oliveira;Jequié;40010000;Salvador;BA;valido;fora da área de ação;RECUSADA;2.0;9
+JEQ-0024;2026-12-07 00:00:00;A58628;45980000.0;Custeio agrícola;613.0;EM ANÁLISE;;Marcos Oliveira;Jequié;45980000;Prado;BA;valido;fora da área de ação;EM ANÁLISE;;4
+JEQ-0025;2026-11-23 00:00:00;A16399;45203130.0;Custeio agrícola;2035.0;RECUSADA;2026-12-02 00:00:00;Fernanda Rocha;Jequié;45203130;Jequié;BA;valido;dentro da área de ação;RECUSADA;9.0;14
+JEQ-0026;2026-12-02 00:00:00;A26879;45200970.0;Crédito pessoal;152.0;RECUSADA;2026-12-11 00:00:00;Marcos Oliveira;Jequié;45200970;Jequié;BA;valido;dentro da área de ação;RECUSADA;9.0;7
+JEQ-0027;2026-12-01 00:00:00;A48680;45700000.0;Custeio agrícola;11615.0;APROVADA;2026-12-07 00:00:00;Fernanda Rocha;Jequié;45700000;Itapetinga;BA;valido;dentro da área de ação;APROVADA;6.0;8
+JEQ-0028;2026-11-26 00:00:00;A58109;40010000.0;Microcrédito;235.0;APROVADA;2026-11-28 00:00:00;Fernanda Rocha;Jequié;40010000;Salvador;BA;valido;fora da área de ação;APROVADA;2.0;11
+JEQ-0029;2026-11-23 00:00:00;A19588;45204000.0;Capital de giro;253.0;APROVADA;2026-12-02 00:00:00;Fernanda Rocha;Jequié;45204000;Jequié;BA;valido;dentro da área de ação;APROVADA;9.0;14
+JEQ-0030;2026-11-10 00:00:00;A42948;45203130.0;Crédito pessoal;100.0;APROVADA;2026-11-15 00:00:00;Marcos Oliveira;Jequié;45203130;Jequié;BA;valido;dentro da área de ação;APROVADA;5.0;23
+JEQ-0031;2026-11-13 00:00:00;A47615;45204000.0;Capital de giro;2315.0;APROVADA;2026-11-24 00:00:00;Fernanda Rocha;Jequié;45204000;Jequié;BA;valido;dentro da área de ação;APROVADA;11.0;20
+JEQ-0032;2026-11-16 00:00:00;A45159;44002000.0;Microcrédito;34.0;APROVADA;2026-11-17 00:00:00;Marcos Oliveira;Jequié;44002000;Feira de Santana;BA;valido;fora da área de ação;APROVADA;1.0;19
+JEQ-0033;2026-11-09 00:00:00;A72753;45200970.0;Capital de giro;653.0;APROVADA;2026-11-20 00:00:00;Marcos Oliveira;Jequié;45200970;Jequié;BA;valido;dentro da área de ação;APROVADA;11.0;24
+JEQ-0034;2026-11-05 00:00:00;A95742;45201970.0;Capital de giro;1915.0;APROVADA;2026-11-12 00:00:00;Fernanda Rocha;Jequié;45201970;Jequié;BA;valido;dentro da área de ação;APROVADA;7.0;26
+JEQ-0035;2026-11-23 00:00:00;A78267;45203130.0;Microcrédito;11.0;RECUSADA;2026-11-29 00:00:00;Marcos Oliveira;Jequié;45203130;Jequié;BA;valido;dentro da área de ação;RECUSADA;6.0;14
+JEQ-0036;2026-12-11 00:00:00;A74527;45204000.0;Crédito pessoal;1445.0;PENDENTE DOCUMENTAÇÃO;;Marcos Oliveira;Jequié;45204000;Jequié;BA;valido;dentro da área de ação;PENDENTE DOCUMENTAÇÃO;;0
+JEQ-0006;2026-11-03 00:00:00;A30617;45203130.0;Crédito pessoal;107.0;APROVADA;2026-11-11 00:00:00;Marcos Oliveira;Jequié;45203130;Jequié;BA;valido;dentro da área de ação;APROVADA;8.0;28
+JEQ-0015;2026-11-13 00:00:00;A70305;45204000.0;Financiamento de veículos;643.0;APROVADA;2026-11-22 00:00:00;Marcos Oliveira;Jequié;45204000;Jequié;BA;valido;dentro da área de ação;APROVADA;9.0;20

@@ -1,0 +1,58 @@
+Olá, Carla Mendes! Alerta de propostas paradas (> 5 dias úteis em 11/12/2026):
+Quantidade: 5 proposta(s)
+  • ITB-0010 | Capital de giro | EM ANÁLISE | 27 dias úteis | R$ 28.850,00
+  • ITB-0013 | Financiamento de veículos | PENDENTE DOCUMENTAÇÃO | 25 dias úteis | R$ 56.150,00
+  • ITB-0003 | Crédito pessoal | PENDENTE DOCUMENTAÇÃO | 17 dias úteis | R$ 6.850,00
+  • ITB-0035 | Custeio agrícola | PENDENTE DOCUMENTAÇÃO | 13 dias úteis | R$ 28.200,00
+  • ITB-0046 | Financiamento de veículos | EM ANÁLISE | 9 dias úteis | R$ 67.100,00
+Por favor, priorize o andamento para retorno ao associado.
+
+=================================================================
+
+Olá, Fernanda Rocha! Alerta de propostas paradas (> 5 dias úteis em 11/12/2026):
+Quantidade: 1 proposta(s)
+  • JEQ-0010 | Custeio agrícola | PENDENTE DOCUMENTAÇÃO | 22 dias úteis | R$ 514,00
+Por favor, priorize o andamento para retorno ao associado.
+
+=================================================================
+
+Olá, João Pedro Alves! Alerta de propostas paradas (> 5 dias úteis em 11/12/2026):
+Quantidade: 7 proposta(s)
+  • ILH-0002 | Capital de giro | EM ANÁLISE | 216 dias úteis | R$ 322.500,00
+  • ILH-0016 | Microcrédito | EM ANÁLISE | 216 dias úteis | R$ 49.000,00
+  • ILH-0026 | Crédito pessoal | EM ANÁLISE | 174 dias úteis | R$ 70.500,00
+  • ILH-0029 | Microcrédito | EM ANÁLISE | 154 dias úteis | R$ 27.000,00
+  • ILH-0027 | Capital de giro | EM ANÁLISE | 64 dias úteis | R$ 402.000,00
+  • ILH-0041 | Custeio agrícola | EM ANÁLISE | 21 dias úteis | R$ 283.500,00
+  • ILH-0003 | Custeio agrícola | EM ANÁLISE | 12 dias úteis | R$ 654.500,00
+Por favor, priorize o andamento para retorno ao associado.
+
+=================================================================
+
+Olá, Marcos Oliveira! Alerta de propostas paradas (> 5 dias úteis em 11/12/2026):
+Quantidade: 2 proposta(s)
+  • JEQ-0016 | Capital de giro | PENDENTE DOCUMENTAÇÃO | 17 dias úteis | R$ 6.965,00
+  • JEQ-0017 | Financiamento de veículos | EM ANÁLISE | 17 dias úteis | R$ 451,00
+Por favor, priorize o andamento para retorno ao associado.
+
+=================================================================
+
+Olá, Patrícia Lima! Alerta de propostas paradas (> 5 dias úteis em 11/12/2026):
+Quantidade: 5 proposta(s)
+  • ILH-0039 | Microcrédito | EM ANÁLISE | 44 dias úteis | R$ 76.000,00
+  • ILH-0019 | Crédito pessoal | PENDENTE DOCUMENTAÇÃO | 22 dias úteis | R$ 51.500,00
+  • ILH-0006 | Custeio agrícola | PENDENTE DOCUMENTAÇÃO | 20 dias úteis | R$ 740.000,00
+  • ILH-0010 | Capital de giro | PENDENTE DOCUMENTAÇÃO | 20 dias úteis | R$ 309.500,00
+  • ILH-0020 | Microcrédito | PENDENTE DOCUMENTAÇÃO | 14 dias úteis | R$ 57.000,00
+Por favor, priorize o andamento para retorno ao associado.
+
+=================================================================
+
+Olá, Rafael Souza! Alerta de propostas paradas (> 5 dias úteis em 11/12/2026):
+Quantidade: 2 proposta(s)
+  • ITB-0049 | Capital de giro | PENDENTE DOCUMENTAÇÃO | 24 dias úteis | R$ 53.200,00
+  • ITB-0012 | Crédito pessoal | EM ANÁLISE | 9 dias úteis | R$ 20.650,00
+Por favor, priorize o andamento para retorno ao associado.
+
+=================================================================
+
