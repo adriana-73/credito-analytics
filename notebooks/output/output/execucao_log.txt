@@ -1,0 +1,2 @@
+[2026-12-21 20:27:39] Execução concluída | Total base: 141 | Propostas paradas (>5d úteis): 22
+[2026-12-21 20:27:39] Execução concluída | Total base: 141 | Propostas paradas (>5d úteis): 22 | Feriados considerados: 9

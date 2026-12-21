@@ -30,38 +30,36 @@ Toda segunda-feira, a consolidação manual das propostas de crédito entre as t
 
 ## 2. Estrutura do Repositório
 
-```text
-vale-do-cacau-credito-analytics/
+<pre>
+credito-analytics/
+├── Dados/
 ├── data/
-│   ├── raw/
-│   │   ├── propostas_ilheus.csv
-│   │   ├── propostas_itabuna.csv
-│   │   └── propostas_jequie.csv
-│   └── processed/
-│       └── base_consolidada_sicredi.csv
+│   ├── processed/
+│   └── raw/
 ├── docs/
+│   └── painel_indicadores_parte4.png
 ├── notebooks/
+│   ├── output/
+│   │   ├── base_consolidada_sicredi.csv
+│   │   ├── execucao_log.txt
+│   │   ├── ind_propostas_paradas.csv
+│   │   ├── ind_solicitado_agencia_linha.csv
+│   │   ├── ind_taxa_aprovacao_agencia.csv
+│   │   ├── ind_tempo_decisao_linha.csv
+│   │   ├── indicadores_diretoria.xlsx
+│   │   ├── mensagens_alerta_gerentes.csv
+│   │   └── mensagens_alerta_gerentes.txt
 │   └── analise_sicredi.ipynb
 ├── reports/
-│   ├── execucao_log.txt
-│   ├── ind_propostas_paradas.csv
-│   ├── ind_solicitado_agencia_linha.csv
-│   ├── ind_taxa_aprovacao_agencia.csv
-│   ├── ind_tempo_decisao_linha.csv
-│   ├── indicadores_diretoria.xlsx
-│   ├── mensagens_alerta_gerentes.csv
-│   ├── mensagens_alerta_gerentes.txt
-│   └── painel_indicadores_parte4.png
 ├── src/
 ├── .gitignore
 ├── README.md
 └── requirements.txt
-
+</pre>
 
 ## 3. Como Executar
 
 1. Instale as dependências especificadas em requirements.txt (pandas, numpy, requests, openpyxl, matplotlib).
-
 2. Mantenha os CSVs brutos das agências em data/raw/.
 3. Abra notebooks/analise_sicredi.ipynb no VS Code / Jupyter e execute as células em sequência (ou clique em Executar Tudo).
 
@@ -107,6 +105,7 @@ vale-do-cacau-credito-analytics/
 <img src="./docs/painel_indicadores_parte4.png" alt="Painel Executivo" width="100%" />
 
 
+## 6. Principais Decisões e Regras de Negócio 
 * Padronização de colunas e textos: remoção de espaços extras, normalização de caixa e mapeamento de domínios antes de agregações.
 * Duplicidades e valores nulos: identificação e tratamento de registros duplicados e campos ausentes com registro de auditoria antes das análises.
 * Datas e dias úteis: conversão de datas para formato temporal e cálculo de dias úteis em aberto (np.busday_count) considerando a data de referência 11/12/2026.
