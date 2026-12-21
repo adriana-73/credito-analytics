@@ -103,7 +103,7 @@ vale-do-cacau-credito-analytics/
 | Financiamento de veículos | 17 | 10,82 |
 | Crédito pessoal | 33 | 2,79 |
 
-** Painel Executivo**
+**Painel Executivo**
 ![Painel Executivo](docs/painel_indicadores_parte4.png)
 
 
