@@ -104,7 +104,7 @@ vale-do-cacau-credito-analytics/
 | Crédito pessoal | 33 | 2,79 |
 
 ** Painel Executivo**
-![Painel Executivo](reports/painel_indicadores_parte4.png)
+![Painel Executivo](docs/painel_indicadores_parte4.png)
 
 
 * Padronização de colunas e textos: remoção de espaços extras, normalização de caixa e mapeamento de domínios antes de agregações.
