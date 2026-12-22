@@ -115,5 +115,5 @@ def main():
     print(f"\n=== FINALIZADO: {sucessos}/{len(df)} cards enviados com sucesso ===")
 
 
-if __name__ == "_main_":
+if __name__== "_main_":
     main()

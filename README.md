@@ -19,7 +19,9 @@ Solução em Python e Pandas para automatizar a consolidação de propostas de c
 
 - [7. Alertas, Bônus de Feriados e Integração BPM](#7-alertas-bônus-de-feriados-e-integração-bpm)
 
-- [8. Próximos Passos / Melhorias Futuras](#8-próximos-passos--melhorias-futuras)
+- [8. Integração com API REST (Notion) e SQL](#8-integração-com-api-rest-notion-e-sql)
+
+- [9. Próximos Passos / Melhorias Futuras](#8-próximos-passos--melhorias-futuras)
 
 ---
 
@@ -117,7 +119,13 @@ credito-analytics/
 * Bônus de dias úteis: calendário de 9 feriados nacionais de 2026 aplicado no cálculo (dias_uteis_com_feriados) e registrado em reports/execucao_log.txt.
 * Integração BPM: temporizador de SLA na etapa Em análise, com aviso preventivo em D+3 dias úteis, escalonamento ao gerente em D+5 dias úteis e pausa formal apenas em pendência documental registrada.
 
-## 8. Próximos Passos / Melhorias Futuras 
+## 8. Integração com API REST (Notion) e SQL
+
+* Automação via API REST (⁠src/integracao_notion.py⁠): script em Python que lê ⁠notebooks/output/ind_propostas_paradas.csv⁠ e consome a API REST do Notion (⁠POST /v1/pages⁠) para criar automaticamente cards em um Kanban de acompanhamento para os gerentes.
+* Boas práticas aplicadas: autenticação via ⁠Bearer Token⁠ em variáveis de ambiente (⁠NOTION_TOKEN⁠ e ⁠NOTION_DATABASE_ID⁠), ⁠timeout⁠ nas requisições e tratamento de erros HTTP.
+* Consultas em SQL (⁠src/consultas_indicadores.sql⁠): queries equivalentes aos indicadores do notebook sobre a base ⁠base_consolidada_sicredi⁠ — taxa de aprovação por agência (⁠GROUP BY⁠, ⁠CASE WHEN⁠, ⁠NULLIF⁠), volume e ticket médio (⁠SUM⁠, ⁠AVG⁠), tempo médio de decisão/SLA (⁠MIN⁠, ⁠MAX⁠, ⁠AVG⁠) e resumo de propostas paradas por gerente.
+
+## 9. Próximos Passos / Melhorias Futuras 
 * Incluir feriados municipais e estaduais adicionais da Bahia no cálculo de dias úteis (complementando os 9 feriados nacionais já aplicados).
 * Adicionar cache local para consultas de CEP (ex.: ViaCEP) a fim de deixar a execução mais rápida e resiliente a quedas de rede.
 * Integrar o envio automático das mensagens de alerta por e-mail ou mensageria interna após revisão da coordenação.
