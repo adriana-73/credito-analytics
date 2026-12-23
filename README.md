@@ -1,6 +1,6 @@
 # Consolidação de Propostas de Crédito — Sicredi Vale do Cacau
 
-Solução em Python e Pandas para automatizar a consolidação de propostas de crédito das agências *Itabuna, **Ilhéus* e *Jequié*, auditar CEPs e áreas de atuação, calcular indicadores executivos, monitorar SLAs em dias úteis e gerar alertas para propostas paradas.
+Solução em Python e Pandas para automatizar a consolidação de propostas de crédito das agências *Itabuna*, *Ilhéus* e *Jequié*, auditar CEPs e áreas de atuação, calcular indicadores executivos, monitorar SLAs em dias úteis e gerar alertas para propostas paradas.
 
 ---
 
@@ -39,7 +39,8 @@ credito-analytics/
 │   ├── processed/
 │   └── raw/
 ├── docs/
-│   └── painel_indicadores_parte4.png
+│   ├── painel_indicadores_parte4.png
+│   └── trecho_readme.md
 ├── notebooks/
 │   ├── output/
 │   │   ├── base_consolidada_sicredi.csv
@@ -54,6 +55,8 @@ credito-analytics/
 │   └── analise_sicredi.ipynb
 ├── reports/
 ├── src/
+│   ├── consultas_indicadores.sql
+│   └── integracao_notion.py
 ├── .gitignore
 ├── README.md
 └── requirements.txt
@@ -121,9 +124,20 @@ credito-analytics/
 
 ## 8. Integração com API REST (Notion) e SQL
 
-* Automação via API REST (⁠src/integracao_notion.py⁠): script em Python que lê ⁠notebooks/output/ind_propostas_paradas.csv⁠ e consome a API REST do Notion (⁠POST /v1/pages⁠) para criar automaticamente cards em um Kanban de acompanhamento para os gerentes.
-* Boas práticas aplicadas: autenticação via ⁠Bearer Token⁠ em variáveis de ambiente (⁠NOTION_TOKEN⁠ e ⁠NOTION_DATABASE_ID⁠), ⁠timeout⁠ nas requisições e tratamento de erros HTTP.
-* Consultas em SQL (⁠src/consultas_indicadores.sql⁠): queries equivalentes aos indicadores do notebook sobre a base ⁠base_consolidada_sicredi⁠ — taxa de aprovação por agência (⁠GROUP BY⁠, ⁠CASE WHEN⁠, ⁠NULLIF⁠), volume e ticket médio (⁠SUM⁠, ⁠AVG⁠), tempo médio de decisão/SLA (⁠MIN⁠, ⁠MAX⁠, ⁠AVG⁠) e resumo de propostas paradas por gerente.
+* Automação via API REST (src/integracao_notion.py): script em Python que lê notebooks/output/ind_propostas_paradas.csv (separado por ;) e consome a API REST do Notion (POST /v1/pages) para criar automaticamente cards em um Kanban de acompanhamento para os gerentes, resolvendo dinamicamente o mapeamento das propriedades do database.
+Marcador Boas práticas aplicadas: autenticação via Bearer Token em variáveis de ambiente (NOTION_TOKEN e NOTION_DATABASE_ID), timeout nas requisições, tratamento de erros HTTP e separação de credenciais fora do código.
+Marcador Consultas em SQL (src/consultas_indicadores.sql): queries equivalentes aos indicadores do notebook sobre a base base_consolidada_sicredi — taxa de aprovação por agência (GROUP BY, CASE WHEN,  NULLIF), volume e ticket médio (SUM, AVG), tempo médio de decisão/SLA (MIN, MAX, AVG) e resumo de propostas paradas por gerente.
+
+## Evidências de Execução
+
+![Consolidação em Python](docs/execucao_notebook.png)
+
+![Envio via API REST (Notion)](docs/execucao_notion_terminal.png)
+
+![Kanban atualizado no Notion](docs/notion_kanban_preenchido.png)
+
+![Painel de indicadores](docs/painel_indicadores_parte4.png)
+
 
 ## 9. Próximos Passos / Melhorias Futuras 
 * Incluir feriados municipais e estaduais adicionais da Bahia no cálculo de dias úteis (complementando os 9 feriados nacionais já aplicados).
