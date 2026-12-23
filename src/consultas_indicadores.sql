@@ -63,7 +63,6 @@ ORDER BY tempo_medio_dias DESC;
 SELECT
     codigo_associado,
     agencia,
-    git
     gerente,
     linha_credito,
     ROUND(valor_solicitado, 2) AS valor_solicitado,
