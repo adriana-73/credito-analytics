@@ -124,6 +124,8 @@ credito-analytics/
 
 ## 8. Integração com API REST (Notion) e SQL
 
+*Kanban no Notion:* [Abrir painel](https://app.notion.com/p/43e4d27e391e8035bc91f2997a80560f?v=43f4d27e391e8035b925000cd22fa9e3&source=copy_link)
+
 * Automação via API REST (src/integracao_notion.py): script em Python que lê notebooks/output/ind_propostas_paradas.csv (separado por ;) e consome a API REST do Notion (POST /v1/pages) para criar automaticamente cards em um Kanban de acompanhamento para os gerentes, resolvendo dinamicamente o mapeamento das propriedades do database.
 Marcador Boas práticas aplicadas: autenticação via Bearer Token em variáveis de ambiente (NOTION_TOKEN e NOTION_DATABASE_ID), timeout nas requisições, tratamento de erros HTTP e separação de credenciais fora do código.
 Marcador Consultas em SQL (src/consultas_indicadores.sql): queries equivalentes aos indicadores do notebook sobre a base base_consolidada_sicredi — taxa de aprovação por agência (GROUP BY, CASE WHEN,  NULLIF), volume e ticket médio (SUM, AVG), tempo médio de decisão/SLA (MIN, MAX, AVG) e resumo de propostas paradas por gerente.
