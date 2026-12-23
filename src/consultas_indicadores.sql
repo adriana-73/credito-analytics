@@ -9,7 +9,7 @@
 -- ------------------------------------------------------------------------------
 -- 1. TAXA DE APROVAÇÃO POR AGÊNCIA
 -- Calcula o total de propostas, aprovadas, reprovadas/pendentes e o % de aprovação
-## ------------------------------------------------------------------------------
+------------------------------------------------------------------------------
 SELECT
     agencia,
     COUNT(*) AS total_propostas,
@@ -63,6 +63,7 @@ ORDER BY tempo_medio_dias DESC;
 SELECT
     codigo_associado,
     agencia,
+    git
     gerente,
     linha_credito,
     ROUND(valor_solicitado, 2) AS valor_solicitado,
